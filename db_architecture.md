@@ -13,6 +13,7 @@
 | start_at | DateTimeField | nn | 開始日時 |
 | end_at | DateTimeField | nn | 終了日時 |
 | is_all_day | BooleanField | nn | 終日イベントか？ |
+| user_id | ForeignKey | nn | ユーザID |
 
 ### 詳細
 - 終日イベントについて  
@@ -30,6 +31,7 @@ ex) 8/1~8/2の終日
 | due_at | DateTimeField |  | タスクの終了時刻 |
 | title | CharField | nn | タイトル |
 | is_completed | BooleanField | nn | 完了したか？ |
+| user_id | ForeignKey | nn | ユーザID |
 
 ### 日のタスク、イベントのタスク、タスクの子タスクの判別方法
 
