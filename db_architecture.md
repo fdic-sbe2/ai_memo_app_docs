@@ -27,17 +27,18 @@ ex) 8/1~8/2の終日
 | - | - | - | - |
 | task_id | uuid4 | pk | タスクID |
 | parent_event_id | ForeignKey |  | 親のイベントID |
-| parennt_task_id | ForeignKey |  | 親のタスクID |
-| due_at | DateTimeField |  | タスクの終了時刻 |
+| parent_task_id | ForeignKey |  | 親のタスクID |
+| due_at | DateTimeField | nn | タスクの期限 |
 | title | CharField | nn | タイトル |
 | is_completed | BooleanField | nn | 完了したか？ |
 | user_id | ForeignKey | nn | ユーザID |
 
 ### 日のタスク、イベントのタスク、タスクの子タスクの判別方法
 
-|parent_event_id|parent_task_id||
-|-|-|-|
-|Null|Null|日のタスク|
-|〇|Null|イベントのタスク|
-|Null|〇|タスクの子タスク|
+| parent_event_id | parent_task_id |  |
+| - | - | - |
+| Null | Null | 日のタスク |
+| 〇 | Null | イベントのタスク |
+| Null | 〇 | タスクの子タスク |
+| 〇 | 〇 | 禁止 |
 
