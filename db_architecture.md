@@ -1,0 +1,22 @@
+# DB構造
+
+## 用語等
+- `pk` Primary Key
+- `nn` Not Null
+
+## event_table
+| カラム名 | 型 | 属性 | 説明 |
+| - | - | - | - |
+| event_id | uuid4 | pk nn | イベントID |
+| title | CharField | nn | タイトル |
+| description | TextField |  | 説明、詳細 |
+| start_at | DateTimeField | nn | 開始時刻 |
+| end_at | DateTimeField | nn | 終了時刻 |
+| all_day | BooleanField | nn | 終日イベントか？ |
+
+### 詳細
+- 終日イベントについて  
+! 00:00で日付の半開区間  
+ex) 8/1~8/2の終日  
+`start_at` 8/1 00:00  
+`end_at` 8/3 00:00  
