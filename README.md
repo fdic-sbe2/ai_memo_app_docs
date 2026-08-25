@@ -1,0 +1,3 @@
+# [ai_memo_app](https://github.com/fdic-sbe2/ai_memo_app)の仕様等
+## インデックス
+- [db_architecture.md](db_architecture.md) データベースの構造
