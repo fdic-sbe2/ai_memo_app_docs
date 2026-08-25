@@ -30,3 +30,12 @@ ex) 8/1~8/2の終日
 | due_at | DateTimeField |  | タスクの終了時刻 |
 | title | CharField | nn | タイトル |
 | is_completed | BooleanField | nn | 完了したか？ |
+
+### 日のタスク、イベントのタスク、タスクの子タスクの判別方法
+
+|parent_event_id|parent_task_id||
+|-|-|-|
+|Null|Null|日のタスク|
+|〇|Null|イベントのタスク|
+|Null|〇|タスクの子タスク|
+
